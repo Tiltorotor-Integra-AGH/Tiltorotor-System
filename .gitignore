@@ -1,0 +1,19 @@
+# ROS 2 build and install artifacts
+build/
+install/
+log/
+
+# Gazebo simulation artifacts and saved states
+core/
+*.log
+
+# Python temporary files and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and OS specific configuration files
+.vscode/
+.idea/
+.DS_Store
